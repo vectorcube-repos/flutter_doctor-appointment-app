@@ -47,9 +47,9 @@ flutter:
 
 # Flutter Native Splash configuration
 flutter_native_splash:
-  color: "#F4F0E8"
-  image: "assets/splash_screen_image/splash_screen_icon_image.jpg"
+  color: "#FFFFFF"
+  image: "assets/splash_screen_image/splash_screen_icon_image.png"
   android_12:
-    color: "#F4F0E8"
-    icon_background_color: "#F4F0E8"
-    image: "assets/splash_screen_image/splash_screen_icon_image.jpg"
+    color: "#FFFFFF"
+    icon_background_color: "#FFFFFF"
+    image: "assets/splash_screen_image/splash_screen_icon_image.png"
